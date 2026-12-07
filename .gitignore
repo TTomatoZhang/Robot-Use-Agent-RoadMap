@@ -1,0 +1,13 @@
+# incremental cache / secrets / OS
+.cache/
+.env
+.DS_Store
+
+# transient query drafts (promote 到 wiki/ 后可清理)
+outputs/queries/*
+!outputs/queries/.gitkeep
+
+# raw inbox 默认不入库大附件，正文素材保留
+raw/**/*.png
+raw/**/*.jpg
+raw/**/*.pdf
