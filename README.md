@@ -1,13 +1,9 @@
 # Robot-Use Agent Wiki
 
-> 让智能体「使用」机器人的全景知识库。方法采用 **Karpathy LLM Wiki 模式**，
-> 主题划分与「工程实战 + 可回查」定位参考 [VLA-Handbook](https://github.com/sou350121/VLA-Handbook)。
-> 语言：中英混合（术语保留英文）。
 
 ## 这是什么
 
-一个**持续复利增长**的个人知识库，不是一次性问答。LLM 把素材编译成结构化、双向链接的 wiki 页，
-每次新增来源或提问都让知识更厚实。当前阶段：**完整骨架 + 11 篇种子文章 + 驱动用 SKILL.md**。
+一个**持续复利增长**的个人知识库，结构化、双向链接的 wiki 页
 
 ## 目录结构
 
@@ -52,11 +48,10 @@ Query   → 对 wiki 提问，优质回答 promote 成正式文章
 Lint    → 查索引一致性 / 链接 / 孤儿页，报告进 outputs/reports/
 ```
 
-详见 [`wiki/SCHEMA.md`](wiki/SCHEMA.md)。在支持 SKILL.md 的 Agent 里说「按 Karpathy 方法维护本知识库」即可。
+详见 [`wiki/SCHEMA.md`](wiki/SCHEMA.md)。
 
 ## 状态
 
 - 9 个主题目录均已建种子文章（共 11 篇）；`raw/` 待正式 ingest 后回填资料映射。
 - 前沿内容更新快——文章里的「未验证项」与 `confidence` 字段是有意保留的诚实标注，回查原文为准。
 
-License: 结构参考 CC BY 4.0 的 VLA-Handbook 与 Karpathy LLM Wiki 理念。
